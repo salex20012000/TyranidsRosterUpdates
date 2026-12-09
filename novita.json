@@ -51,10 +51,44 @@
       "summary": "GW ha modificato il collegamento o la data del Munitorum. Verificare i punti Tyranids nel documento ufficiale.",
       "before_sha256": "a610999eacb2bbe4ef84f00d2f0eafbd40aaf153ba402a81ff41c5d57503b15d",
       "after_sha256": "c8adba0229645c7c886dedac5f155e906d138228bf9ae4d47ad3fb69b0ad6eb0"
+    },
+    {
+      "id": "2c6018619c3a854249fb286d8cd53c7e0a66d870a4af7622d510384367c80d42",
+      "detected_at": "2026-12-09T11:43:16+00:00",
+      "source": "GW ufficiale",
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf",
+      "title": "Faction Pack: Tyranids",
+      "status": "da_verificare",
+      "kind": "documento_nuovo",
+      "edition": null,
+      "target_edition_verified": false,
+      "tyranids_mentioned": true,
+      "material_change_confirmed": false,
+      "database_ready": false,
+      "before_sha256": null,
+      "after_sha256": "d3eeeb369349634c44e07d09861fde9086ec33d7d2adb190d776f3daad3ed446",
+      "summary": "Documento ufficiale nuovo o modificato. Verificare edizione, pertinenza Tyranids e modifiche effettive prima di aggiornare il database."
+    },
+    {
+      "id": "8fd5c939aea6603a42ea8850ab4382da21f864cddf80f8fd8b0dbcc41ea6f7d9",
+      "detected_at": "2026-12-09T11:43:16+00:00",
+      "source": "GW ufficiale",
+      "url": "https://assets.warhammer-community.com/ita_09-12_warhammer_40000_faction_pack_tyranids-oudq42njwb-kkveq0v5tm.pdf",
+      "title": "Pacchetto della Fazione: Tiranidi",
+      "status": "da_verificare",
+      "kind": "documento_nuovo",
+      "edition": null,
+      "target_edition_verified": false,
+      "tyranids_mentioned": true,
+      "material_change_confirmed": false,
+      "database_ready": false,
+      "before_sha256": null,
+      "after_sha256": "1892006a5abdf45df1cc5505ee9825503a8fe20da2c1f05504e6e24794152362",
+      "summary": "Documento ufficiale nuovo o modificato. Verificare edizione, pertinenza Tyranids e modifiche effettive prima di aggiornare il database."
     }
   ],
-  "last_check": "2026-12-08T18:49:40+00:00",
-  "health": "ok",
+  "last_check": "2026-12-09T11:43:16+00:00",
+  "health": "partial",
   "checks": [
     {
       "url": "https://www.warhammer-community.com/api/search/downloads/?monitor_language=english",
@@ -70,9 +104,8 @@
     },
     {
       "url": "https://www.warhammer-community.com/en-gb/downloads/warhammer-40000/",
-      "status": "ok",
-      "scope": "indicatore Munitorum",
-      "publication_marker": "[[\"http://mfm.warhammer-community.com/\", \"updated 14/10/2026\"]]"
+      "status": "error",
+      "message": "Indicatore Munitorum non trovato: controllo da verificare"
     },
     {
       "url": "https://assets.warhammer-community.com/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.pdf",
@@ -80,7 +113,7 @@
       "edition": null
     },
     {
-      "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.pdf",
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf",
       "status": "ok",
       "edition": null
     },
@@ -95,7 +128,7 @@
       "edition": null
     },
     {
-      "url": "https://assets.warhammer-community.com/ita_14-10_wh40k_faction_pack_tyranids-bpr7d5yhkk-xceyzg5dbg.pdf",
+      "url": "https://assets.warhammer-community.com/ita_09-12_warhammer_40000_faction_pack_tyranids-oudq42njwb-kkveq0v5tm.pdf",
       "status": "ok",
       "edition": null
     },

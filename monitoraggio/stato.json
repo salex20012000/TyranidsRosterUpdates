@@ -2,11 +2,11 @@
   "schema_version": 1,
   "pages": {
     "https://www.warhammer-community.com/api/search/downloads/?monitor_language=english": {
-      "last_success": "2026-12-08T18:49:40+00:00",
+      "last_success": "2026-12-09T11:43:16+00:00",
       "documents_found": 3
     },
     "https://www.warhammer-community.com/api/search/downloads/?monitor_language=italian": {
-      "last_success": "2026-12-08T18:49:40+00:00",
+      "last_success": "2026-12-09T11:43:16+00:00",
       "documents_found": 3
     }
   },
@@ -21,13 +21,13 @@
       "title": "Core Rules",
       "text_sha256": "c3872a73e4ec0cbcf0ff803f8f76668e3ff514c295dc4897c8957c7bf7857d04",
       "edition": null,
-      "last_success": "2026-12-08T18:49:40+00:00"
+      "last_success": "2026-12-09T11:43:16+00:00"
     },
     "https://assets.warhammer-community.com/eng_wh40k_core&key_universal_rules_updates-lu3grocned-rphh78bl6k.pdf": {
       "title": "Universal Rules Updates",
       "text_sha256": "eb1296692a3b141a415d524008513613ea6b46b1348c230f2867d4fbcd7a1197",
       "edition": null,
-      "last_success": "2026-12-08T18:49:40+00:00"
+      "last_success": "2026-12-09T11:43:16+00:00"
     },
     "https://assets.warhammer-community.com/eng_wh40k_faction_pack_tyranids-kbkk66qiwc-nh0khbkupv.pdf": {
       "title": "Faction Pack: Tyranids",
@@ -39,13 +39,13 @@
       "title": "Regole Base",
       "text_sha256": "dc2ca9881a358859fed83bd459c124ad593b33ea89cc0bdaca385fcee777be41",
       "edition": null,
-      "last_success": "2026-12-08T18:49:40+00:00"
+      "last_success": "2026-12-09T11:43:16+00:00"
     },
     "https://assets.warhammer-community.com/ita_wh40k_core&key_universal_rules_updates-kox4axxcpb-u0hfxvis8q.pdf": {
       "title": "Aggiornamenti alle Regole Base",
       "text_sha256": "aacdef6eb877e530e7234266f134d0773b722ba1c806ccbbc4a68e32eee7d513",
       "edition": null,
-      "last_success": "2026-12-08T18:49:40+00:00"
+      "last_success": "2026-12-09T11:43:16+00:00"
     },
     "https://assets.warhammer-community.com/ita_wh40k_faction_pack_tyranids-hdhbeml6hr-mrme0hgpng.pdf": {
       "title": "Pacchetto della Fazione: Tiranidi",
@@ -64,11 +64,23 @@
       "text_sha256": "2ff21723adb39ba309978ecb2104e5754b694b6d53929a3d70886a46a0bab63f",
       "edition": null,
       "last_success": "2026-12-08T18:49:40+00:00"
+    },
+    "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf": {
+      "title": "Faction Pack: Tyranids",
+      "text_sha256": "d3eeeb369349634c44e07d09861fde9086ec33d7d2adb190d776f3daad3ed446",
+      "edition": null,
+      "last_success": "2026-12-09T11:43:16+00:00"
+    },
+    "https://assets.warhammer-community.com/ita_09-12_warhammer_40000_faction_pack_tyranids-oudq42njwb-kkveq0v5tm.pdf": {
+      "title": "Pacchetto della Fazione: Tiranidi",
+      "text_sha256": "1892006a5abdf45df1cc5505ee9825503a8fe20da2c1f05504e6e24794152362",
+      "edition": null,
+      "last_success": "2026-12-09T11:43:16+00:00"
     }
   },
   "baseline_completed": true,
   "baseline_pending": [],
-  "last_check": "2026-12-08T18:49:40+00:00",
+  "last_check": "2026-12-09T11:43:16+00:00",
   "checks": [
     {
       "url": "https://www.warhammer-community.com/api/search/downloads/?monitor_language=english",
@@ -84,9 +96,8 @@
     },
     {
       "url": "https://www.warhammer-community.com/en-gb/downloads/warhammer-40000/",
-      "status": "ok",
-      "scope": "indicatore Munitorum",
-      "publication_marker": "[[\"http://mfm.warhammer-community.com/\", \"updated 14/10/2026\"]]"
+      "status": "error",
+      "message": "Indicatore Munitorum non trovato: controllo da verificare"
     },
     {
       "url": "https://assets.warhammer-community.com/eng_01-06_warhammer40k_new40k_core_rules-was6fbu1ix-hfewhmxyiy.pdf",
@@ -94,7 +105,7 @@
       "edition": null
     },
     {
-      "url": "https://assets.warhammer-community.com/eng_14-10_wh40k_faction_pack_tyranids-an12izciwp-np2hnkcsje.pdf",
+      "url": "https://assets.warhammer-community.com/eng_09-12_warhammer_40000_faction_pack_tyranids-yy7qi2avxd-rbuenp5xtj.pdf",
       "status": "ok",
       "edition": null
     },
@@ -109,7 +120,7 @@
       "edition": null
     },
     {
-      "url": "https://assets.warhammer-community.com/ita_14-10_wh40k_faction_pack_tyranids-bpr7d5yhkk-xceyzg5dbg.pdf",
+      "url": "https://assets.warhammer-community.com/ita_09-12_warhammer_40000_faction_pack_tyranids-oudq42njwb-kkveq0v5tm.pdf",
       "status": "ok",
       "edition": null
     },
