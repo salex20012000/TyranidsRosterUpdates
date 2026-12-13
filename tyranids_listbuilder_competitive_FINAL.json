@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "database_name": "Tyranids List Builder Competitive",
-  "content_version": "V3-AUDITED-52-LOADOUT-CONTRACT-GW-MFM-V1.5-SYNC",
+  "content_version": "V3-AUDITED-52-LOADOUT-CONTRACT-GW-MFM-V1.5-SYNC-GW20261209-CANDIDATE",
   "edition": "11",
   "database_role": "LIST_BUILDER_COMPETITIVE",
   "release_channel": "FINAL",
@@ -1401,10 +1401,18 @@
             "summary_it": "Aura: le armi da tiro delle unità TYRANIDS amiche entro 6\" ottengono ASSAULT e LETHAL HITS."
           },
           {
-            "ability": "Will of the Hive Mind",
+            "ability": "Tactical Leader",
+            "type": "UNIT_WIDE",
+            "active_when": "IN_UNIT",
+            "summary_it": "Una volta per round di battaglia, per armata: quando scegli questa unità come bersaglio di uno stratagemma base, riduci di 1 PC il costo di quell’utilizzo.",
+            "source": "GW Tyranids Faction Pack v1.4 / Rules, Updates and Points v1.7 — 2026-12-09"
+          },
+          {
+            "ability": "Strategic Commander",
             "type": "SELF_ONLY",
-            "active_when": "ALWAYS",
-            "summary_it": "Riduzione CP per Stratagemma su unità TYRANIDS amica entro 12\"; non è un bonus trasferito dalla relazione Leader."
+            "active_when": "WARLORD_AND_NOT_DESTROYED_AT_BATTLE_ROUND_START",
+            "summary_it": "All’inizio del round di battaglia, se un modello con questa abilità è il tuo Generale e non è distrutto, ottieni 1 PC.",
+            "source": "GW Tyranids Faction Pack v1.4 / Rules, Updates and Points v1.7 — 2026-12-09"
           }
         ]
       },
@@ -1459,6 +1467,20 @@
             "active_when": "ALWAYS",
             "target": "FRIENDLY_TYRANIDS_UNIT_WITHIN_9",
             "summary_it": "Aura: unità TYRANIDS amiche entro 9\" sono entro Synapse Range."
+          },
+          {
+            "ability": "Tactical Leader",
+            "type": "UNIT_WIDE",
+            "active_when": "IN_UNIT",
+            "summary_it": "Una volta per round di battaglia, per armata: quando scegli questa unità come bersaglio di uno stratagemma base, riduci di 1 PC il costo di quell’utilizzo.",
+            "source": "GW Tyranids Faction Pack v1.4 / Rules, Updates and Points v1.7 — 2026-12-09"
+          },
+          {
+            "ability": "Strategic Commander",
+            "type": "SELF_ONLY",
+            "active_when": "WARLORD_AND_NOT_DESTROYED_AT_BATTLE_ROUND_START",
+            "summary_it": "All’inizio del round di battaglia, se un modello con questa abilità è il tuo Generale e non è distrutto, ottieni 1 PC.",
+            "source": "GW Tyranids Faction Pack v1.4 / Rules, Updates and Points v1.7 — 2026-12-09"
           }
         ]
       },
@@ -1725,7 +1747,7 @@
     "unit_id_crosscheck": "PASS",
     "dual_database_integrity": "PASS",
     "runtime_structural_audit": "PASS",
-    "production_installation": "READY_AFTER_COPYING_FINAL_RUNTIME_FILES_AND_ASSETS",
+    "production_installation": "HOLD_PENDING_FULL_AUDIT_AND_ANDROID_TEST",
     "game_data_v1_5_dependency": "PASS"
   },
   "integrity_checks": {
@@ -1810,5 +1832,8 @@
       "Carnifex Bio-plasma/Spine banks add-ons",
       "Harridan/Hierophant quantity normalization"
     ]
+  },
+  "gw_update_2026_12_09": {
+    "status": "CANDIDATE_NOT_RELEASED"
   }
 }
